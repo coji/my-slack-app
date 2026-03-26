@@ -8,6 +8,7 @@ declare namespace Cloudflare {
 		SLACK_LOGGING_LEVEL: string;
 		DB: D1Database;
 		ASSETS: Fetcher;
+		GOOGLE_AI_API_KEY?: string;
 	}
 }
 interface Env extends Cloudflare.Env {}

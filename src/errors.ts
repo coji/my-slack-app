@@ -10,4 +10,10 @@ export type SlackApiError = {
   cause?: unknown
 }
 
-export type AppError = DatabaseError | SlackApiError
+export type LyriaApiError = {
+  type: 'LyriaApiError'
+  message: string
+  cause?: unknown
+}
+
+export type AppError = DatabaseError | SlackApiError | LyriaApiError
